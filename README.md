@@ -1,19 +1,61 @@
 # MEYRAX
 
-Application Windows pour Destiny 2 : coffre, builds, raids, donjons, Osiris et statistiques.
+**A Windows companion app for Destiny 2.** Your vault, builds, raids, dungeons, Trials and stats in one place.
 
-## Installer
+[**Download the latest version**](https://github.com/orpx0lyks-ux/meyrax/releases/latest) · Windows 10 and 11 · Free · English and French
 
-1. Télécharge `MEYRAX_…_x64-setup.exe` dans la [dernière version](https://github.com/orpx0lyks-ux/meyrax/releases/latest).
-2. Lance-le. Windows peut afficher « Éditeur inconnu », car l'installateur n'a pas de certificat Windows payant.
-3. Dans Paramètres, Comptes Bungie, clique sur « Se connecter ».
+## Features
 
-Les nouvelles versions s'annoncent ensuite dans l'application.
+### Your Guardian and your gear
 
-## Tes données
+- **Dashboard**: your Guardian in 3D, reset countdowns in your local time, activity performance, vault, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
+- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items.
+- **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
+- **Collections and wish list**: see what you are missing, and get notified when a roll you want shows up on your account.
 
-La connexion se fait sur le site de Bungie : MEYRAX ne voit jamais ton mot de passe. Tes accès sont gardés
-dans le Gestionnaire d'identification de Windows. Pendant la connexion et son renouvellement, ils passent par
-la page de connexion de MEYRAX, qui ne les enregistre pas.
+### Builds
 
-MEYRAX n'est ni affilié à Bungie, ni approuvé par Bungie. Destiny est une marque de Bungie, Inc.
+- **My builds**: create, compare, share and equip complete builds. During an activity, MEYRAX brings the pieces to your character and equips them once you are back in orbit or in a social space.
+- **Optimizer**: find the best armor combinations for your stat goals, exotic, set bonuses and subclass.
+- **Gunsmith**: assemble a weapon piece by piece and watch its stats change.
+
+### Activities
+
+- **Raids and dungeons**: completions, times, success rate and progress over time.
+- **Trials**: a full player card side by side with two other players.
+- **History and players**: every match with its report. Look up and follow other players.
+- **Calendar, Xûr, checkpoints and Riven's wishes**: the week at a glance, Xûr's offers, checkpoint bots, and all the wall combinations for Last Wish.
+
+### Extras, off by default
+
+- **Discord**: show the activity you are playing on your profile.
+- **Stuttering on Steam**: set up [D2SteamFix](https://github.com/d2checkpoint-com/D2SteamFix) from the Settings. It blocks the Steam overlay while you play. Requires version 2.10.0 or later.
+
+## Install
+
+1. Download `MEYRAX_…_x64-setup.exe` from the [latest release](https://github.com/orpx0lyks-ux/meyrax/releases/latest).
+2. Run it. Windows may show "Unknown publisher", because the installer does not have a paid Windows certificate.
+3. In MEYRAX, open **Settings**, then **Bungie accounts**, and click **Sign in**.
+
+MEYRAX tells you when a new version is out, and installs it when you click. Each update is signed, and MEYRAX refuses any file that does not match its signature.
+
+The app language can be changed in **Settings**, **Language**.
+
+## Your data
+
+- You sign in on Bungie's website. **MEYRAX never sees your password.**
+- Your access tokens are kept in Windows Credential Manager. When you sign in, and when your access is renewed, they pass through the MEYRAX sign-in page, which does not store them.
+- Your vault, builds and history are saved on your PC and stay readable offline.
+- MEYRAX only moves, equips or locks an item when you ask it to.
+
+## Something wrong?
+
+[Open an issue](https://github.com/orpx0lyks-ux/meyrax/issues) with your MEYRAX version, what you did and what happened. Issues are public, so do not post anything private.
+
+## Credits
+
+- Game data and images: [Bungie.net API](https://github.com/Bungie-net/api).
+- Tier list: *Destiny 2: Endgame Analysis* by @theaegisrelic.
+- Steam overlay fix: [D2SteamFix](https://github.com/d2checkpoint-com/D2SteamFix) by d2checkpoint.com.
+
+MEYRAX is not affiliated with or endorsed by Bungie. Destiny is a trademark of Bungie, Inc.
