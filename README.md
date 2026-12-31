@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Free</b> · Windows 10 and 11 · English and French
+  <b>Free</b> · Windows 10 and 11 · 7 languages
 </p>
 
 <p align="center">
@@ -28,6 +28,7 @@
 ### <img src="images/layout-dashboard.svg" alt="" width="22" align="top"> Your Guardian and your gear
 
 - **Dashboard**: your Guardian in 3D, reset countdowns in your local time, activity performance, vault, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
+- **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic.
 - **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items.
 - **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
 - **Collections and wish list**: see what you are missing, and get notified when a roll you want shows up on your account.
@@ -80,13 +81,38 @@
 ## Install
 
 1. Download `MEYRAX_…_x64-setup.exe` from the [latest release](https://github.com/orpx0lyks-ux/meyrax/releases/latest).
-2. Run it. Windows may show "Unknown publisher", because the installer does not have a paid Windows certificate.
+2. Run it. If Windows shows "Windows protected your PC", follow [the steps below](#windows-protected-your-pc).
 3. In MEYRAX, open **Settings**, then **Bungie accounts**, and click **Sign in**.
 
 > [!TIP]
 > MEYRAX tells you when a new version is out, and installs it when you click. Each update is signed, and MEYRAX refuses any file that does not match its signature.
 
-The app language can be changed in **Settings**, **Language**.
+MEYRAX is available in English, French, German, Spanish, Italian, Brazilian Portuguese and Russian. Change the language, and choose a 12-hour or 24-hour clock, in **Settings**, **Language and time**. German, Spanish, Italian, Portuguese and Russian have not been proofread by native speakers yet: corrections are welcome in the [issues](https://github.com/orpx0lyks-ux/meyrax/issues).
+
+### Windows protected your PC
+
+Windows shows this blue window for apps it does not know yet. MEYRAX has no paid Windows certificate, so its publisher appears as unknown. The message does not mean that a virus was found.
+
+1. Click **More info**.
+2. Check that the app name starts with `MEYRAX_` and ends with `_x64-setup.exe`.
+3. Click **Run anyway**.
+
+Your browser may also warn you when the download ends. In that case, choose **Keep**.
+
+**Check the file before you run it**
+
+- Download MEYRAX only from the [releases page](https://github.com/orpx0lyks-ux/meyrax/releases) of this repository.
+- Compare its fingerprint. GitHub shows a `sha256` code next to the installer on the release page. In PowerShell, open the download folder and run:
+
+  ```powershell
+  Get-FileHash .\MEYRAX_*_x64-setup.exe
+  ```
+
+  Both codes must be identical, apart from upper and lower case. If they differ, delete the file and download it again.
+- You can also scan the file with your antivirus.
+
+> [!NOTE]
+> On some Windows 11 PCs, Smart App Control blocks unknown apps and offers no **Run anyway** button. Turning it off lowers the protection of the whole PC, so we do not recommend doing it just for MEYRAX.
 
 ## Your data
 
