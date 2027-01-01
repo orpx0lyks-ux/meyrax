@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="images/dashboard.webp" alt="The dashboard: a Guardian in 3D, reset countdowns, activity performance and the vault" width="100%">
+  <img src="images/dashboard.webp" alt="The dashboard: an animated Arc Warlock in 3D, reset countdowns, activity performance and the vault" width="100%">
   <br><sub>Screenshots show a demo account.</sub>
 </p>
 
@@ -27,7 +27,7 @@
 
 ### <img src="images/layout-dashboard.svg" alt="" width="22" align="top"> Your Guardian and your gear
 
-- **Dashboard**: your Guardian in 3D, reset countdowns in your local time, activity performance, vault, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
+- **Dashboard**: your Guardian in 3D, animated to match its class and subclass, reset countdowns in your local time, activity performance, vault, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
 - **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic.
 - **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items.
 - **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
