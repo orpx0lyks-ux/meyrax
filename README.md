@@ -20,7 +20,7 @@
 
 <p align="center">
   <img src="images/dashboard.webp" alt="The dashboard: an animated Arc Warlock in 3D, reset countdowns, activity performance and the vault" width="100%">
-  <br><sub>Screenshots show a demo account.</sub>
+  <br><sub>Screenshots of MEYRAX show a demo account.</sub>
 </p>
 
 ## Features
@@ -28,6 +28,7 @@
 ### <img src="images/layout-dashboard.svg" alt="" width="22" align="top"> Your Guardian and your gear
 
 - **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, vault, recent items, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
+- **Your own keys**: give a key to any action, such as opening a page, scanning the vault or equipping a build, and to every in-game function.
 - **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic.
 - **Alerts**: postmaster almost full, Xûr, wish list items and the weekly reset, in Windows and at the corner of your screen, even over the game in windowed fullscreen. Keep MEYRAX next to the clock to get them with its window closed.
 - **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too, and a double-click collects an item from the postmaster. Weapons show the Champion type they counter.
@@ -90,10 +91,16 @@
 
 ### <img src="images/puzzle.svg" alt="" width="22" align="top"> Extras, off by default
 
-- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a shortcut hides it. Destiny 2 must run in windowed or windowed fullscreen mode.
+- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a key hides it. Destiny 2 must run in windowed or windowed fullscreen mode.
+- **Raid diagrams**: during a raid, a simplified map of each encounter with its legend, the steps to follow and what makes you fail, for ten raids and The Pantheon. Vow of the Disciple and Sundered Doctrine also get a strip with their 26 symbols. Bungie does not tell which encounter you are at, so you change it with a key. Show the diagram in its own window or together with the in-game window, and set the opacity of each.
 - **Player list reading**: when you open the player list in the game, MEYRAX takes a picture of the screen, reads the names on your PC, then discards the picture. It is never sent anywhere, and MEYRAX never presses a key for you.
 - **Discord**: show the activity you are playing on your profile.
 - **Stuttering on Steam**: set up [D2SteamFix](https://github.com/d2checkpoint-com/D2SteamFix) from the Settings. It blocks the Steam overlay while you play.
+
+<p align="center">
+  <img src="images/raid-diagrams.webp" alt="Destiny 2 during Vow of the Disciple, with the Acquisition diagram on the left, the 26 symbols at the bottom and the stopwatch at the top right" width="100%">
+  <br><sub>Raid diagram, symbols and stopwatch in Vow of the Disciple</sub>
+</p>
 
 <p align="center">
   <img src="images/in-game-window.webp" alt="The in-game window during a Crucible match: stopwatch, fireteam and other players, with K/D and playtime" width="420">
