@@ -27,9 +27,10 @@
 
 ### <img src="images/layout-dashboard.svg" alt="" width="22" align="top"> Your Guardian and your gear
 
-- **Dashboard**: your Guardian in 3D, animated to match its class and subclass, reset countdowns in your local time, activity performance, vault, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
+- **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, vault, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
 - **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic.
-- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items.
+- **Windows alerts**: postmaster almost full, Xûr, wishlist items and the weekly reset, even with the window closed if you keep MEYRAX next to the clock.
+- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why.
 - **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
 - **Collections and wish list**: see what you are missing, and get notified when a roll you want shows up on your account.
 
@@ -64,7 +65,7 @@
 ### <img src="images/swords.svg" alt="" width="22" align="top"> Activities
 
 - **Raids and dungeons**: completions, times, success rate and progress over time.
-- **Trials**: a full player card side by side with two other players.
+- **Trials**: a full player card side by side with two other players, filled automatically with your in-game fireteam.
 - **History and players**: every match with its report. Look up and follow other players.
 - **Calendar, Xûr, checkpoints and Riven's wishes**: the week at a glance, Xûr's offers, checkpoint bots, and all the wall combinations for Last Wish.
 
