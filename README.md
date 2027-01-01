@@ -29,11 +29,13 @@
 
 - **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, vault, recent items, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
 - **Your own keys**: give a key to any action, such as opening a page, scanning the vault or equipping a build, and to every in-game function.
-- **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic.
+- **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic. Or make it yours, with your own accent color and a background image.
 - **Alerts**: postmaster almost full, Xûr, wish list items and the weekly reset, in Windows and at the corner of your screen, even over the game in windowed fullscreen. Keep MEYRAX next to the clock to get them with its window closed.
 - **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too, and a double-click collects an item from the postmaster. Weapons show the Champion type they counter.
 - **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
-- **Collections and wish list**: see what you are missing, and get notified when a roll you want shows up on your account.
+- **Collections, titles and triumphs**: see which items you are missing, how far you are on each title, what is left to do, and the triumphs waiting to be claimed in the game.
+- **Wish list**: get notified when a roll you want shows up on your account.
+- **light.gg**: open the page of any weapon or armor piece in one click.
 
 <table>
   <tr>
@@ -91,8 +93,8 @@
 
 ### <img src="images/puzzle.svg" alt="" width="22" align="top"> Extras, off by default
 
-- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a key hides it. Destiny 2 must run in windowed or windowed fullscreen mode.
-- **Raid diagrams**: during a raid, a simplified map of each encounter with its legend, the steps to follow and what makes you fail, for ten raids and The Pantheon. Vow of the Disciple and Sundered Doctrine also get a strip with their 26 symbols. Bungie does not tell which encounter you are at, so you change it with a key. Show the diagram in its own window or together with the in-game window, and set the opacity of each.
+- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a key hides it. Choose its style: the full window, one line, two lines or the stopwatch alone. Another key switches between the small and the full window. Destiny 2 must run in windowed or windowed fullscreen mode.
+- **Raid diagrams**: during a raid, a simplified map of each encounter with its legend, the steps to follow and what makes you fail, for ten raids and The Pantheon. Vow of the Disciple and Sundered Doctrine also get a strip with their 26 symbols. Bungie does not tell which encounter you are at, so you change it with a key. Show the diagram in its own window or together with the in-game window, and set the opacity of each. You can also hide the written steps, to keep only the map and its legend.
 - **Player list reading**: when you open the player list in the game, MEYRAX takes a picture of the screen, reads the names on your PC, then discards the picture. It is never sent anywhere, and MEYRAX never presses a key for you.
 - **Discord**: show the activity you are playing on your profile.
 - **Stuttering on Steam**: set up [D2SteamFix](https://github.com/d2checkpoint-com/D2SteamFix) from the Settings. It blocks the Steam overlay while you play.
@@ -111,7 +113,7 @@
 
 1. Download `MEYRAX_…_x64-setup.exe` from the [latest release](https://github.com/orpx0lyks-ux/meyrax/releases/latest).
 2. Run it. If Windows shows "Windows protected your PC", follow [the steps below](#windows-protected-your-pc).
-3. In MEYRAX, open **Settings**, then **Bungie accounts**, and click **Sign in**.
+3. In MEYRAX, open **Settings**, then **Bungie accounts**, and click **Sign in**. At the first launch, a short welcome guide takes you there.
 
 > [!TIP]
 > MEYRAX tells you when a new version is out, and installs it when you click. Each update is signed, and MEYRAX refuses any file that does not match its signature.
