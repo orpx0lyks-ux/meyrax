@@ -27,10 +27,10 @@
 
 ### <img src="images/layout-dashboard.svg" alt="" width="22" align="top"> Your Guardian and your gear
 
-- **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, vault, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
+- **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, vault, recent items, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
 - **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic.
-- **Windows alerts**: postmaster almost full, Xûr, wishlist items and the weekly reset, even with the window closed if you keep MEYRAX next to the clock.
-- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too.
+- **Alerts**: postmaster almost full, Xûr, wish list items and the weekly reset, in Windows and at the corner of your screen, even over the game in windowed fullscreen. Keep MEYRAX next to the clock to get them with its window closed.
+- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too, and a double-click collects an item from the postmaster. Weapons show the Champion type they counter.
 - **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
 - **Collections and wish list**: see what you are missing, and get notified when a roll you want shows up on your account.
 
@@ -49,7 +49,8 @@
 
 - **My builds**: create, compare, share and equip complete builds. During an activity, MEYRAX brings the pieces to your character and equips them once you are back in orbit or in a social space.
 - **Optimizer**: find the best armor combinations for your stat goals, exotic, set bonuses and subclass.
-- **Gunsmith**: assemble a weapon piece by piece and watch its stats change.
+- **In-game loadouts**: your 20 slots, laid out as in the game. Click one to see its items and mods, then equip it, edit it or copy it to a build.
+- **Gunsmith**: assemble a weapon on a single screen, with base or enhanced perks and mods, and watch its stats change.
 
 <table>
   <tr>
@@ -62,23 +63,42 @@
   </tr>
 </table>
 
+<p align="center">
+  <img src="images/loadouts.webp" alt="The 20 in-game loadouts as numbered tiles, with the items and mods of the selected one" width="100%">
+  <br><sub>In-game loadouts</sub>
+</p>
+
 ### <img src="images/swords.svg" alt="" width="22" align="top"> Activities
 
 - **Raids and dungeons**: completions, times, success rate and progress over time.
-- **Trials**: a full player card side by side with two other players, filled automatically with your in-game fireteam.
-- **Session report**: time played, wins, best run and gear received, shown once you close the game.
+- **Trials**: a full player card side by side with two other players, filled automatically with your in-game fireteam. For your opponents, paste a screenshot of the in-game player list or type the names.
+- **Session report**: time played, wins, best run, gear received, and the currencies and materials you earned, shown once you close the game.
 - **History and players**: every match with its report. Look up and follow other players.
-- **Calendar, Xûr, checkpoints and Riven's wishes**: the week at a glance, Xûr's offers, checkpoint bots, and all the wall combinations for Last Wish.
+- **Vendors**: what Xûr, Banshee-44, Commander Zavala, Ada-1, Tess Everis (Bright Dust only), Special Deliveries and the Quest Archive have for you. Click a weapon to see its perks. Buying stays in the game.
+- **Calendar, checkpoints and Riven's wishes**: the week at a glance, checkpoint bots, and all the wall combinations for Last Wish.
 
-<p align="center">
-  <img src="images/raids.webp" alt="Raid clears, times and recent runs" width="100%">
-  <br><sub>Raids</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%"><img src="images/raids.webp" alt="Raid clears, times and recent runs"></td>
+    <td width="50%"><img src="images/vendors.webp" alt="The weapons offered by Banshee-44, with their perks"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Raids</sub></td>
+    <td align="center"><sub>Vendors</sub></td>
+  </tr>
+</table>
 
 ### <img src="images/puzzle.svg" alt="" width="22" align="top"> Extras, off by default
 
+- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a shortcut hides it. Destiny 2 must run in windowed or windowed fullscreen mode.
+- **Player list reading**: when you open the player list in the game, MEYRAX takes a picture of the screen, reads the names on your PC, then discards the picture. It is never sent anywhere, and MEYRAX never presses a key for you.
 - **Discord**: show the activity you are playing on your profile.
-- **Stuttering on Steam**: set up [D2SteamFix](https://github.com/d2checkpoint-com/D2SteamFix) from the Settings. It blocks the Steam overlay while you play. Requires version 2.10.0 or later.
+- **Stuttering on Steam**: set up [D2SteamFix](https://github.com/d2checkpoint-com/D2SteamFix) from the Settings. It blocks the Steam overlay while you play.
+
+<p align="center">
+  <img src="images/in-game-window.webp" alt="The in-game window during a Crucible match: stopwatch, fireteam and other players, with K/D and playtime" width="420">
+  <br><sub>In-game window, with made-up players</sub>
+</p>
 
 ## Install
 
