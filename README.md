@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="images/dashboard.webp" alt="The dashboard: an animated Arc Warlock in 3D, reset countdowns, activity performance and the vault" width="100%">
+  <img src="images/dashboard.webp" alt="The dashboard: an animated Arc Warlock in 3D, reset countdowns, activity performance and the vault, with tabs for the other dashboards" width="100%">
   <br><sub>Screenshots of MEYRAX show a demo account.</sub>
 </p>
 
@@ -28,10 +28,12 @@
 ### <img src="images/layout-dashboard.svg" alt="" width="22" align="top"> Your Guardian and your gear
 
 - **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, the activity you are playing, vault, recent items, favorite build and postmaster.
-- **Make it yours**: move, resize or hide the dashboard panels and choose your quick actions. Give a key to any action, such as opening a page, scanning the vault or equipping a build. Pick one of seven themes (the original gold, Void, Solar, Arc, Stasis, Strand and Prismatic), or set your own accent color and background image.
+- **Several dashboards**: up to nine, each with its own name and panels. Duplicate one to start from it, and choose the one that opens when Destiny 2 starts.
+- **Make it yours**: move, resize or hide the dashboard panels and choose your quick actions. Give a key to any action, such as opening a page, scanning the vault or equipping a build. Pick one of seven themes (the original gold, Void, Solar, Arc, Stasis, Strand and Prismatic), or set your own accent color and background image. Text comes in three sizes: small, normal and large.
 - **Alerts**: postmaster almost full, Xûr, wish list items and the weekly reset, in Windows and at the corner of your screen, even over the game in windowed fullscreen. Keep MEYRAX next to the clock to get them with its window closed.
-- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too, and a double-click collects an item from the postmaster. Weapons show the Champion type they counter, and the page of any weapon or armor piece on light.gg is one click away.
+- **Vault**: every character next to the vault. Drag and drop to move items, and **undo the move** with one click. Select several items to move, lock or mark them all at once. Filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too, and a double-click collects an item from the postmaster. Weapons show the Champion type they counter, and the page of any weapon or armor piece on light.gg is one click away.
 - **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
+- **Exotic catalysts**: in the collections, the ones you have, what is left to do for the others, and how to get those you are missing.
 - **Collections and wish list**: see which items you are missing, and get notified when a roll you want shows up on your account. For titles and triumphs, see how far you are, what is left to do, and what is waiting to be claimed in the game.
 
 <table>
@@ -43,11 +45,20 @@
     <td align="center"><sub>Vault</sub></td>
     <td align="center"><sub>PvE endgame tier list</sub></td>
   </tr>
+  <tr>
+    <td width="50%"><img src="images/vault-selection.webp" alt="Four weapons selected in the vault, with buttons to move, lock or mark them together"></td>
+    <td width="50%"><img src="images/catalysts.webp" alt="Exotic catalysts with the progress of each one"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Several items at once</sub></td>
+    <td align="center"><sub>Exotic catalysts</sub></td>
+  </tr>
 </table>
 
 ### <img src="images/layers.svg" alt="" width="22" align="top"> Builds
 
 - **My builds**: create, compare, share and equip complete builds. During an activity, MEYRAX brings the pieces to your character and equips them once you are back in orbit or in a social space.
+- **The right build for the activity**: choose the PvE and PvP activities each build is for. Once you are in orbit, the **In game** panel of the dashboard offers to equip it. Nothing changes without your click.
 - **Optimizer**: find the best armor combinations for your stat goals, exotic, set bonuses and subclass.
 - **In-game loadouts**: your 20 slots, laid out as in the game. Click one to see its items and mods, then equip it, edit it or copy it to a build.
 - **Gunsmith**: assemble a weapon on a single screen, with base or enhanced perks and mods, and watch its stats change.
@@ -98,14 +109,21 @@
 The window and the player list reading are off by default. Turn them on in **Settings**, **In-game window**.
 
 - **What it shows**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D.
+- **In Nightfalls and conquests**: the anti-Champion ammo on the weapons each player has equipped, the type your fireteam is missing, and everyone's playtime. Only weapons count: MEYRAX does not look at what an artifact or a subclass can stop.
 - **How it looks**: the full window, one line, two lines or the stopwatch alone. Choose its place, its size and its opacity and, with several screens, the one it opens on. Destiny 2 must run in windowed or windowed fullscreen mode.
 - **How you control it**: clicks go through the window. One key hides it, another switches between the small and the full window. You choose every key.
 - **On the dashboard too**: the **In game** panel shows the same information inside MEYRAX, even with the window off.
 
-<p align="center">
-  <img src="images/in-game-window.webp" alt="The in-game window during a Crucible match: stopwatch, fireteam and other players, with K/D and playtime" width="420">
-  <br><sub>In-game window, with made-up players</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%"><img src="images/in-game-window.webp" alt="The in-game window during a Crucible match: stopwatch, fireteam and other players, with K/D and playtime"></td>
+    <td width="50%"><img src="images/in-game-champions.webp" alt="The in-game window during a conquest: the anti-Champion ammo each player brings, with Unstoppable missing, and playtime"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>In Crucible, with made-up players</sub></td>
+    <td align="center"><sub>In a conquest, with made-up players</sub></td>
+  </tr>
+</table>
 
 ### Raid diagrams
 
