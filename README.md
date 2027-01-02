@@ -93,7 +93,7 @@
 
 ### <img src="images/puzzle.svg" alt="" width="22" align="top"> Extras, off by default
 
-- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a key hides it. Choose its style: the full window, one line, two lines or the stopwatch alone. Another key switches between the small and the full window. Destiny 2 must run in windowed or windowed fullscreen mode.
+- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a key hides it. Choose its style: the full window, one line, two lines or the stopwatch alone. Another key switches between the small and the full window. With several screens, pick the one it opens on. Destiny 2 must run in windowed or windowed fullscreen mode.
 - **Raid diagrams**: during a raid, a simplified map of each encounter with its legend, the steps to follow and what makes you fail, for ten raids and The Pantheon. Vow of the Disciple and Sundered Doctrine also get a strip with their 26 symbols. Bungie does not tell which encounter you are at, so you change it with a key. Show the diagram in its own window or together with the in-game window, and set the opacity of each. You can also hide the written steps, to keep only the map and its legend.
 - **Player list reading**: when you open the player list in the game, MEYRAX takes a picture of the screen, reads the names on your PC, then discards the picture. It is never sent anywhere, and MEYRAX never presses a key for you.
 - **Discord**: show the activity you are playing on your profile.
@@ -151,8 +151,7 @@ What MEYRAX uses, as **minimum / average / maximum**:
 
 | | Memory (MB) | Processor (%) | Graphics card (%) | Graphics memory (MB) |
 | --- | --- | --- | --- | --- |
-| In game, every in-game window shown | 434 / 442 / 458 | 0 / 0.1 / 0.3 | 0 / 0.1 / 0.1 | 250 / 260 / 276 |
-| In game, one-line window | 369 / 374 / 377 | 0 / 0 / 0.2 | 0 / 0 / 0 | 243 / 245 / 246 |
+| While playing Destiny 2 | 338 / 343 / 349 | 0 / 0.1 / 0.4 | 0 / 0 / 0 | 168 / 175 / 216 |
 | Minimized | 369 / 405 / 439 | 0 / 0.1 / 0.6 | 0 / 0 / 0 | 452 / 464 / 476 |
 | Vault open | 326 / 406 / 591 | 0 / 0 / 0.4 | 0 / 0 / 0 | 295 / 300 / 305 |
 | Dashboard with the 3D Guardian | 589 / 592 / 596 | 0.3 / 0.7 / 1.6 | 3.2 / 5.7 / 6.7 | 425 / 427 / 442 |
@@ -160,12 +159,28 @@ What MEYRAX uses, as **minimum / average / maximum**:
 
 MEYRAX opens in about 0.8 seconds. The 3D Guardian stops moving while Destiny 2 is running.
 
+### Effect on your frame rate
+
+| Destiny 2, camera still | Average frame rate | 99% of frames faster than | Delay before a frame reaches the screen |
+| --- | --- | --- | --- |
+| **First session** | | | |
+| In-game window hidden | 232 fps | 188 fps | 6.4 ms |
+| In-game window over the game | 208 fps (-10%) | 171 fps (-9%) | 11.9 ms (+5.5 ms) |
+| **Second session** | | | |
+| In-game window hidden | 238 fps | 193 fps | 6.2 ms |
+| In-game window on another screen | 237 fps (-1%) | 189 fps (-2%) | 6.4 ms (+0.2 ms) |
+
+MEYRAX itself uses almost nothing, but a window on top of the game makes Windows combine the two images instead of sending the game straight to the screen. To keep your full frame rate:
+
+- **With several screens**, open the in-game window on a screen other than the game's: **Settings**, **In-game window**, **Screen**. The differences measured there are as small as those between two identical measurements.
+- **With a single screen**, hide the window with its key when every millisecond counts, in Crucible or Trials for example. The game goes straight to the screen again.
+
 <details>
 <summary>How it was measured</summary>
 
-MEYRAX 2.24.0 with a demo account, on an Intel Core i9-13900K, 32 GB of memory and an NVIDIA GeForce RTX 3090. Two runs, one reading about every 1.4 seconds, all MEYRAX processes added together. The processor figure is a share of the whole processor, and the graphics figure is the busiest engine, as in Task Manager. A slower PC shows higher percentages.
+MEYRAX 2.24.0, and 2.25.0 for the second frame rate session, on an Intel Core i9-13900K, 32 GB of memory and an NVIDIA GeForce RTX 3090. One reading about every 1.4 seconds, all MEYRAX processes added together. The row with the game running comes from a real session, the others from two runs with a demo account. The processor figure is a share of the whole processor, and the graphics figure is the busiest engine, as in Task Manager. A slower PC shows higher percentages.
 
-The in-game rows were measured with the main window minimized and without Destiny 2 itself: they show what MEYRAX uses, not the effect on your frame rate. Windows may also handle the game's image differently when a window sits on top of it. If you notice a difference, hide the in-game window with its key or turn it off in the settings.
+The frame rate was measured with Intel PresentMon 2.6.1, in windowed fullscreen, with the three in-game windows (activity, raid diagram and symbols) shown and hidden in turn: six periods of about 45 seconds in the first session, four of about 40 seconds in the second. Each session has its own "hidden" rows, because the game does not run exactly the same from one session to the next. It comes from a single PC: yours may differ.
 </details>
 
 ## Can the in-game window get me banned?
