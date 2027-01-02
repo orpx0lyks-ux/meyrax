@@ -145,6 +145,37 @@ Your browser may also warn you when the download ends. In that case, choose **Ke
 > [!NOTE]
 > On some Windows 11 PCs, Smart App Control blocks unknown apps and offers no **Run anyway** button. Turning it off lowers the protection of the whole PC, so we do not recommend doing it just for MEYRAX.
 
+## Performance
+
+What MEYRAX uses, as **minimum / average / maximum**:
+
+| | Memory (MB) | Processor (%) | Graphics card (%) | Graphics memory (MB) |
+| --- | --- | --- | --- | --- |
+| In game, every in-game window shown | 434 / 442 / 458 | 0 / 0.1 / 0.3 | 0 / 0.1 / 0.1 | 250 / 260 / 276 |
+| In game, one-line window | 369 / 374 / 377 | 0 / 0 / 0.2 | 0 / 0 / 0 | 243 / 245 / 246 |
+| Minimized | 369 / 405 / 439 | 0 / 0.1 / 0.6 | 0 / 0 / 0 | 452 / 464 / 476 |
+| Vault open | 326 / 406 / 591 | 0 / 0 / 0.4 | 0 / 0 / 0 | 295 / 300 / 305 |
+| Dashboard with the 3D Guardian | 589 / 592 / 596 | 0.3 / 0.7 / 1.6 | 3.2 / 5.7 / 6.7 | 425 / 427 / 442 |
+| Going quickly from page to page | 354 / 509 / 808 | 0 / 1.3 / 3.9 | 0 / 1.9 / 9.6 | 331 / 485 / 868 |
+
+MEYRAX opens in about 0.8 seconds. The 3D Guardian stops moving while Destiny 2 is running.
+
+<details>
+<summary>How it was measured</summary>
+
+MEYRAX 2.24.0 with a demo account, on an Intel Core i9-13900K, 32 GB of memory and an NVIDIA GeForce RTX 3090. Two runs, one reading about every 1.4 seconds, all MEYRAX processes added together. The processor figure is a share of the whole processor, and the graphics figure is the busiest engine, as in Task Manager. A slower PC shows higher percentages.
+
+The in-game rows were measured with the main window minimized and without Destiny 2 itself: they show what MEYRAX uses, not the effect on your frame rate. Windows may also handle the game's image differently when a window sits on top of it. If you notice a difference, hide the in-game window with its key or turn it off in the settings.
+</details>
+
+## Can the in-game window get me banned?
+
+We know of no ban caused by MEYRAX, but only Bungie decides, so nobody can promise you zero risk. The in-game window is off by default.
+
+- It is a separate Windows window. MEYRAX puts no code into the game, does not read its memory or network traffic, and never presses a key for you.
+- Bungie says it does not ban players for using common third-party apps such as Discord, OBS or RTSS, and that bans are reviewed, not automatic. MEYRAX is not named there. Read [Bungie's policy](https://safety.bungie.net/hc/en-us/articles/42308518654100-Bungie-Game-Account-Restrictions-and-Banning-Policies).
+- Reading the player list takes a picture of the screen when you press your key. It is a separate option, also off by default.
+
 ## Your data
 
 > [!IMPORTANT]
