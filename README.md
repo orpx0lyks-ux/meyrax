@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#features">Features</a> · <a href="#install">Install</a> · <a href="#your-data">Your data</a> · <a href="#something-wrong">Help</a> · <a href="#credits">Credits</a>
+  <a href="#features">Features</a> · <a href="#in-game-window">In-game window</a> · <a href="#install">Install</a> · <a href="#performance">Performance</a> · <a href="#your-data">Your data</a> · <a href="#something-wrong">Help</a> · <a href="#credits">Credits</a>
 </p>
 
 <p align="center">
@@ -27,15 +27,12 @@
 
 ### <img src="images/layout-dashboard.svg" alt="" width="22" align="top"> Your Guardian and your gear
 
-- **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, vault, recent items, favorite build and postmaster. Move, resize or hide the panels, and choose your own quick actions.
-- **Your own keys**: give a key to any action, such as opening a page, scanning the vault or equipping a build, and to every in-game function.
-- **Seven themes**: the original gold, plus Void, Solar, Arc, Stasis, Strand and Prismatic. Or make it yours, with your own accent color and a background image.
+- **Dashboard**: your Guardian in 3D, animated to match its class and subclass, ready for a photo, reset countdowns in your local time, activity performance, the activity you are playing, vault, recent items, favorite build and postmaster.
+- **Make it yours**: move, resize or hide the dashboard panels and choose your quick actions. Give a key to any action, such as opening a page, scanning the vault or equipping a build. Pick one of seven themes (the original gold, Void, Solar, Arc, Stasis, Strand and Prismatic), or set your own accent color and background image.
 - **Alerts**: postmaster almost full, Xûr, wish list items and the weekly reset, in Windows and at the corner of your screen, even over the game in windowed fullscreen. Keep MEYRAX next to the clock to get them with its window closed.
-- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too, and a double-click collects an item from the postmaster. Weapons show the Champion type they counter.
+- **Vault**: every character next to the vault. Drag and drop to move items, filter by typing (`range>60`), spot duplicates and compare up to four items. **Clean up** suggests what you can dismantle, and why. Recent items come with advice too, and a double-click collects an item from the postmaster. Weapons show the Champion type they counter, and the page of any weapon or armor piece on light.gg is one click away.
 - **PvE endgame tier list**: your weapons and exotics matched with the community spreadsheet *Destiny 2: Endgame Analysis* by @theaegisrelic.
-- **Collections, titles and triumphs**: see which items you are missing, how far you are on each title, what is left to do, and the triumphs waiting to be claimed in the game.
-- **Wish list**: get notified when a roll you want shows up on your account.
-- **light.gg**: open the page of any weapon or armor piece in one click.
+- **Collections and wish list**: see which items you are missing, and get notified when a roll you want shows up on your account. For titles and triumphs, see how far you are, what is left to do, and what is waiting to be claimed in the game.
 
 <table>
   <tr>
@@ -73,12 +70,11 @@
 
 ### <img src="images/swords.svg" alt="" width="22" align="top"> Activities
 
-- **Raids and dungeons**: completions, times, success rate and progress over time.
+- **Raids and dungeons**: completions, times, success rate and progress over time, checkpoint bots, and all the wall combinations of Riven's wishes for Last Wish.
 - **Trials**: a full player card side by side with two other players, filled automatically with your in-game fireteam. For your opponents, paste a screenshot of the in-game player list or type the names.
-- **Session report**: time played, wins, best run, gear received, and the currencies and materials you earned, shown once you close the game.
-- **History and players**: every match with its report. Look up and follow other players.
-- **Vendors**: what Xûr, Banshee-44, Commander Zavala, Ada-1, Tess Everis (Bright Dust only), Special Deliveries and the Quest Archive have for you. Click a weapon to see its perks. Buying stays in the game.
-- **Calendar, checkpoints and Riven's wishes**: the week at a glance, checkpoint bots, and all the wall combinations for Last Wish.
+- **History and session report**: every match with its report. When you close the game, see your time played, wins, best run, gear received, and the currencies and materials you earned.
+- **Players**: look up and follow other players.
+- **Calendar and vendors**: the week at a glance, and what Xûr, Banshee-44, Commander Zavala, Ada-1, Tess Everis (Bright Dust only), Special Deliveries and the Quest Archive have for you. Click a weapon to see its perks. Buying stays in the game.
 
 <table>
   <tr>
@@ -93,21 +89,70 @@
 
 ### <img src="images/puzzle.svg" alt="" width="22" align="top"> Extras, off by default
 
-- **In-game window**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D. Clicks go through it, and a key hides it. Choose its style: the full window, one line, two lines or the stopwatch alone. Another key switches between the small and the full window. With several screens, pick the one it opens on. Destiny 2 must run in windowed or windowed fullscreen mode.
-- **Raid diagrams**: during a raid, a simplified map of each encounter with its legend, the steps to follow and what makes you fail, for ten raids and The Pantheon. Vow of the Disciple and Sundered Doctrine also get a strip with their 26 symbols. Bungie does not tell which encounter you are at, so you change it with a key. Show the diagram in its own window or together with the in-game window, and set the opacity of each. You can also hide the written steps, to keep only the map and its legend.
-- **Player list reading**: when you open the player list in the game, MEYRAX takes a picture of the screen, reads the names on your PC, then discards the picture. It is never sent anywhere, and MEYRAX never presses a key for you.
+- **In-game window**: your activity, your fireteam and raid diagrams over Destiny 2. [Everything about it](#in-game-window).
 - **Discord**: show the activity you are playing on your profile.
 - **Stuttering on Steam**: set up [D2SteamFix](https://github.com/d2checkpoint-com/D2SteamFix) from the Settings. It blocks the Steam overlay while you play.
+
+## In-game window
+
+The window and the player list reading are off by default. Turn them on in **Settings**, **In-game window**.
+
+- **What it shows**: a small window over Destiny 2 with the current activity, a stopwatch, your best time in raids and dungeons, your fireteam and your reminders. In Crucible, it shows each player's K/D.
+- **How it looks**: the full window, one line, two lines or the stopwatch alone. Choose its place, its size and its opacity and, with several screens, the one it opens on. Destiny 2 must run in windowed or windowed fullscreen mode.
+- **How you control it**: clicks go through the window. One key hides it, another switches between the small and the full window. You choose every key.
+- **On the dashboard too**: the **In game** panel shows the same information inside MEYRAX, even with the window off.
+
+<p align="center">
+  <img src="images/in-game-window.webp" alt="The in-game window during a Crucible match: stopwatch, fireteam and other players, with K/D and playtime" width="420">
+  <br><sub>In-game window, with made-up players</sub>
+</p>
+
+### Raid diagrams
+
+During a raid, MEYRAX shows a simplified map of each encounter with its legend, the steps to follow and what makes you fail, for ten raids and The Pantheon. Vow of the Disciple and Sundered Doctrine also get a strip with their 26 symbols.
+
+- Bungie does not tell which encounter you are at, so you change it with a key, or with the buttons of the dashboard panel.
+- Show the diagram in its own window or together with the in-game window, and set the opacity of each. You can hide the written steps, to keep only the map and its legend.
 
 <p align="center">
   <img src="images/raid-diagrams.webp" alt="Destiny 2 during Vow of the Disciple, with the Acquisition diagram on the left, the 26 symbols at the bottom and the stopwatch at the top right" width="100%">
   <br><sub>Raid diagram, symbols and stopwatch in Vow of the Disciple</sub>
 </p>
 
-<p align="center">
-  <img src="images/in-game-window.webp" alt="The in-game window during a Crucible match: stopwatch, fireteam and other players, with K/D and playtime" width="420">
-  <br><sub>In-game window, with made-up players</sub>
-</p>
+### Player list reading
+
+When you open the player list in the game, MEYRAX takes a picture of the screen, reads the names on your PC and shows those players in the **In game** panel, and in the in-game window if it is on. The picture is then discarded and never sent anywhere. This is a separate option, which also works without the window: keep the dashboard open in MEYRAX.
+
+### Effect on your frame rate
+
+| Destiny 2, camera still | Average frame rate | 99% of frames faster than | Delay before a frame reaches the screen |
+| --- | --- | --- | --- |
+| **First session** | | | |
+| In-game window hidden | 232 fps | 188 fps | 6.4 ms |
+| In-game window over the game | 208 fps (-10%) | 171 fps (-9%) | 11.9 ms (+5.5 ms) |
+| **Second session** | | | |
+| In-game window hidden | 238 fps | 193 fps | 6.2 ms |
+| In-game window on another screen | 237 fps (-1%) | 189 fps (-2%) | 6.4 ms (+0.2 ms) |
+
+MEYRAX itself uses almost nothing, but a window on top of the game makes Windows combine the two images instead of sending the game straight to the screen. To keep your full frame rate:
+
+- **With several screens**, open the in-game window on a screen other than the game's: **Settings**, **In-game window**, **Screen**. The differences measured there are as small as those between two identical measurements.
+- **Or use the dashboard instead**: turn the in-game window off and keep MEYRAX open on your other screen. The **In game** panel shows your activity, stopwatch, fireteam, opponents, reminders and raid diagram, and the player list if you turned its reading on. You change the raid encounter with the buttons of the panel, as the in-game keys need the window. We have not measured this setup separately.
+- **With a single screen**, hide the window with its key when every millisecond counts, in Crucible or Trials for example. The game goes straight to the screen again.
+
+<details>
+<summary>How the frame rate was measured</summary>
+
+On the same PC as in [Performance](#performance), with Intel PresentMon 2.6.1, in windowed fullscreen, with the three in-game windows (activity, raid diagram and symbols) shown and hidden in turn: six periods of about 45 seconds in the first session (MEYRAX 2.24.0), four of about 40 seconds in the second (2.25.0). Each session has its own "hidden" rows, because the game does not run exactly the same from one session to the next. It comes from a single PC: yours may differ.
+</details>
+
+### Can it get me banned?
+
+**MEYRAX does not touch Destiny 2's memory, files or network traffic, and never presses a key for you.** There is therefore no known reason for it to cause a ban, and we know of no ban caused by it. Only Bungie decides, though, so nobody can promise you zero risk.
+
+- The in-game window is a separate Windows window, and MEYRAX puts no code into the game.
+- Bungie says it does not ban players for using common third-party apps such as Discord, OBS or RTSS, and that bans are reviewed, not automatic. MEYRAX is not named there. Read [Bungie's policy](https://safety.bungie.net/hc/en-us/articles/42308518654100-Bungie-Game-Account-Restrictions-and-Banning-Policies).
+- Reading the player list only asks Windows for a picture of the screen when you press your key, like a screenshot tool. The names are then read on your PC.
 
 ## Install
 
@@ -159,37 +204,13 @@ What MEYRAX uses, as **minimum / average / maximum**:
 
 MEYRAX opens in about 0.8 seconds. The 3D Guardian stops moving while Destiny 2 is running.
 
-### Effect on your frame rate
-
-| Destiny 2, camera still | Average frame rate | 99% of frames faster than | Delay before a frame reaches the screen |
-| --- | --- | --- | --- |
-| **First session** | | | |
-| In-game window hidden | 232 fps | 188 fps | 6.4 ms |
-| In-game window over the game | 208 fps (-10%) | 171 fps (-9%) | 11.9 ms (+5.5 ms) |
-| **Second session** | | | |
-| In-game window hidden | 238 fps | 193 fps | 6.2 ms |
-| In-game window on another screen | 237 fps (-1%) | 189 fps (-2%) | 6.4 ms (+0.2 ms) |
-
-MEYRAX itself uses almost nothing, but a window on top of the game makes Windows combine the two images instead of sending the game straight to the screen. To keep your full frame rate:
-
-- **With several screens**, open the in-game window on a screen other than the game's: **Settings**, **In-game window**, **Screen**. The differences measured there are as small as those between two identical measurements.
-- **With a single screen**, hide the window with its key when every millisecond counts, in Crucible or Trials for example. The game goes straight to the screen again.
+The in-game window can lower the frame rate of the game when it sits on top of it: [see by how much](#effect-on-your-frame-rate). **The alternative is the In game panel of the dashboard**: it shows the same information inside MEYRAX, on your second screen, with nothing on top of the game. You can then leave the in-game window off.
 
 <details>
 <summary>How it was measured</summary>
 
-MEYRAX 2.24.0, and 2.25.0 for the second frame rate session, on an Intel Core i9-13900K, 32 GB of memory and an NVIDIA GeForce RTX 3090. One reading about every 1.4 seconds, all MEYRAX processes added together. The row with the game running comes from a real session, the others from two runs with a demo account. The processor figure is a share of the whole processor, and the graphics figure is the busiest engine, as in Task Manager. A slower PC shows higher percentages.
-
-The frame rate was measured with Intel PresentMon 2.6.1, in windowed fullscreen, with the three in-game windows (activity, raid diagram and symbols) shown and hidden in turn: six periods of about 45 seconds in the first session, four of about 40 seconds in the second. Each session has its own "hidden" rows, because the game does not run exactly the same from one session to the next. It comes from a single PC: yours may differ.
+MEYRAX 2.24.0, on an Intel Core i9-13900K, 32 GB of memory and an NVIDIA GeForce RTX 3090. One reading about every 1.4 seconds, all MEYRAX processes added together. The row with the game running comes from a real session, the others from two runs with a demo account. The processor figure is a share of the whole processor, and the graphics figure is the busiest engine, as in Task Manager. A slower PC shows higher percentages.
 </details>
-
-## Can the in-game window get me banned?
-
-We know of no ban caused by MEYRAX, but only Bungie decides, so nobody can promise you zero risk. The in-game window is off by default.
-
-- It is a separate Windows window. MEYRAX puts no code into the game, does not read its memory or network traffic, and never presses a key for you.
-- Bungie says it does not ban players for using common third-party apps such as Discord, OBS or RTSS, and that bans are reviewed, not automatic. MEYRAX is not named there. Read [Bungie's policy](https://safety.bungie.net/hc/en-us/articles/42308518654100-Bungie-Game-Account-Restrictions-and-Banning-Policies).
-- Reading the player list takes a picture of the screen when you press your key. It is a separate option, also off by default.
 
 ## Your data
 
